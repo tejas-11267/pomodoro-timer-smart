@@ -5,7 +5,8 @@ export default defineConfig({
   base: '/Pomodoro/',
   plugins: [react()],
   server: {
-    port: 5173,
-    open: true
+    port: 5174,
+    open: true,
+    allowedHosts: true
   }
 })
