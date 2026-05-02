@@ -1,0 +1,86 @@
+export const PRESETS = [
+  {
+    id: 'study',
+    name: 'Study Mode',
+    icon: '📚',
+    focusTime: 50 * 60,
+    breakTime: 10 * 60,
+    color: '#f5c5a3',
+    description: 'Deep focus sessions for studying',
+  },
+  {
+    id: 'sprint',
+    name: 'Sprint Mode',
+    icon: '⚡',
+    focusTime: 25 * 60,
+    breakTime: 5 * 60,
+    color: '#f2a7b3',
+    description: 'Classic Pomodoro technique',
+  },
+  {
+    id: 'jogging',
+    name: 'Jogging Mode',
+    icon: '🏃',
+    focusTime: 30,
+    breakTime: 15,
+    color: '#d4a574',
+    description: '30s run / 15s rest intervals',
+  },
+  {
+    id: 'gym',
+    name: 'Gym Mode',
+    icon: '💪',
+    focusTime: 45,
+    breakTime: 15,
+    color: '#e8b896',
+    description: '45s work / 15s rest intervals',
+  },
+  {
+    id: 'custom',
+    name: 'Custom Mode',
+    icon: '✨',
+    focusTime: 25 * 60,
+    breakTime: 5 * 60,
+    color: '#c47882',
+    description: 'Create your own timer',
+  },
+];
+
+export const AI_KEYWORD_MAP = {
+  study: { focus: 50, break: 10, unit: 'min' },
+  exam: { focus: 60, break: 15, unit: 'min' },
+  gym: { focus: 45, break: 15, unit: 'sec' },
+  workout: { focus: 45, break: 15, unit: 'sec' },
+  running: { focus: 30, break: 15, unit: 'sec' },
+  jogging: { focus: 30, break: 15, unit: 'sec' },
+  focus: { focus: 40, break: 10, unit: 'min' },
+  meditation: { focus: 20, break: 5, unit: 'min' },
+  reading: { focus: 45, break: 10, unit: 'min' },
+  coding: { focus: 50, break: 10, unit: 'min' },
+  writing: { focus: 40, break: 10, unit: 'min' },
+  yoga: { focus: 60, break: 10, unit: 'sec' },
+};
+
+export const ENVIRONMENTS = [
+  {
+    id: 'rainy',
+    name: 'Rainy Night',
+    icon: '🌧️',
+    className: 'theme-rainy',
+    gradient: 'linear-gradient(180deg, #1a1210 0%, #1e1816 50%, #221c18 100%)',
+  },
+  {
+    id: 'forest',
+    name: 'Forest',
+    icon: '🌲',
+    className: 'theme-forest',
+    gradient: 'linear-gradient(180deg, #151a12 0%, #1a2214 50%, #182018 100%)',
+  },
+  {
+    id: 'cafe',
+    name: 'Café Study',
+    icon: '☕',
+    className: 'theme-cafe',
+    gradient: 'linear-gradient(180deg, #1a1410 0%, #2d2118 50%, #1a1610 100%)',
+  },
+];
